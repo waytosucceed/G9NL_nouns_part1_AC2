@@ -1,0 +1,112 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Read the following sentence and identify the underlined word:<br> Despite the cold wind, the old soldier stood tall, driven by sheer <b><u>courage</u></b>.",
+    "options": [
+      "Common",
+      "Concrete",
+      "Abstract",
+      "Collective"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Identify the underlined noun in the sentence below:<br> The mayor of <b><u>Wellington</u></b> announced new initiatives to reduce traffic congestion.",
+    "options": [
+      "Collective",
+      "Abstract",
+      "Common",
+      "Proper"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Choose the correct collective noun to complete the sentence:<br> <b>A sudden _____ of geese flew over the wetlands, honking loudly in formation</b>.",
+    "options": [
+      "pack",
+      "swarm",
+      "gaggle",
+      "troop"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Read the sentence below and identify the underlined noun:<br> Her hands trembled as she recalled the <b><u>betrayal</u></b> that had shattered their friendship.",
+    "options": [
+      "Abstract",
+      "Collective",
+      "Concrete",
+      "Proper"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "Read the sentence carefully. What type of noun is the underlined word?<br> He looked through the <b><u>glass</u></b>, his thoughts a million miles away.",
+    "options": [
+      "Abstract",
+      "Concrete",
+      "Proper",
+      "Collective"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Read the sentence and identify the type of the underlined noun:<br> The speech ignited a <b><u>fire</u></b> in their hearts that no storm could extinguish.",
+    "options": [
+      "Proper",
+      "Common",
+      "Concrete",
+      "Abstract"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "Choose the most suitable collective noun to complete the sentence:<br> <b>A _____ of judges was appointed to oversee the national debate tournament.</b>",
+    "options": [
+      "council",
+      "gang",
+      "jury",
+      "flock"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Which of the underlined words is a Proper Noun?<br> The <b><u>ship</u></b> sailed through the rough <b><u>waters</u></b> of the <b><u>Tasman Sea</u></b> during a <b><u>storm</u></b>.",
+    "options": [
+      "ship",
+      "waters",
+      "storm",
+      "Tasman Sea"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Read the sentence and determine how the underlined noun is being used:<br> After the verdict, a heavy <b><u>silence</u></b> settled over the courtroom.",
+    "options": [
+      "Proper",
+      "Abstract",
+      "Concrete",
+      "Collective"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Identify the underlined noun in the sentence below:<br> The <b><u>mechanic</u></b> worked late into the night repairing the broken engine.",
+    "options": [
+      "Proper",
+      "Common",
+      "Collective",
+      "Abstract"
+    ],
+    "correct": 1
+  }
+]
